@@ -73,7 +73,7 @@ export default function Hero() {
             className="relative -mx-5 overflow-hidden lg:col-span-8 lg:-mr-10 xl:-mr-[8vw]"
           >
             <img
-              src="/cars/kia-seltos-xline.jpg"
+              src={`${import.meta.env.BASE_URL}cars/kia-seltos-xline.jpg`}
               alt="Kia Seltos X-Line SUV in matte grey"
               loading="eager"
               decoding="async"
